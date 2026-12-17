@@ -1,0 +1,2 @@
+rootProject.name = "bKashManagerPro"
+include ':app'
